@@ -7,7 +7,10 @@
         This module sends notifications (activities) to HR 1 month before
         the expiry of Employee Visa, ID, and Passport.
     """,
-    'author': 'Antigravity',
+    'author': 'Concept Solutions LLC',
+    'company': 'Concept Solutions LLC',
+    'maintainer': 'Concept Solutions LLC',
+    'website': 'https://www.csloman.com',
     'depends': ['hr', 'hr_employee_tag_tracking', 'hr_employee_passport'],
     'data': [
         'data/ir_cron_data.xml',
