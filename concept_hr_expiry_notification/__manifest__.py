@@ -11,7 +11,7 @@
     'company': 'Concept Solutions LLC',
     'maintainer': 'Concept Solutions LLC',
     'website': 'https://www.csloman.com',
-    'depends': ['hr', 'hr_employee_tag_tracking', 'hr_employee_passport'],
+    'depends': ['hr', 'hr_employee_tag_tracking'],
     'data': [
         'data/ir_cron_data.xml',
         'views/hr_employee_views.xml',
