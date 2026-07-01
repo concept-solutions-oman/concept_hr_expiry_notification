@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Employee Search View inheritance for Group By -->
+    <record id="view_employee_filter_inherit_expiry" model="ir.ui.view">
+        <field name="name">hr.employee.search.inherit.expiry</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group" position="inside">
+                <filter string="Visa Expiry Date" name="group_visa_expire" context="{'group_by': 'visa_expire'}"/>
+                <filter string="ID Expiry Date" name="group_id_expiry_date" context="{'group_by': 'id_expiry_date'}"/>
+                <filter string="Passport Expiry Date" name="group_passport_expiry_date" context="{'group_by': 'passport_expiry_date'}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
